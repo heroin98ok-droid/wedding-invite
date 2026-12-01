@@ -1,5 +1,0 @@
-HUONG DAN THEM NHAC NEN CHO THIEP CUOI:
-1. Chep file nhac .mp3 cua ban vao thu muc nay (assets/audio/).
-2. Doi ten file nhac thanh: love-story-indila.mp3
-   (Hoac giu ten khac roi sua ten trong file config.js muc music -> sources)
-3. Neu chua kip them file .mp3, khi deploy len web thiep van tu dong du phong phat nhac YouTube.
